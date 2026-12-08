@@ -169,8 +169,8 @@ div.brief-objects > span#star {
 div.brief-objects > span#obstacle {
     color: red;
 }
-div.brief-objects > span#pacman {
-    color: yellow;
+div.brief-objects > span#player {
+    color: #FF9F1C;
 }
 .brief-controls {
     position: relative;
@@ -304,4 +304,18 @@ table, th {
     -o-transform: translate(-50%, -50%);
     -webkit-transform: translate(-50%, -50%);
     transform: translate(-50%, -50%);
+}
+footer.credits {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 6px 12px;
+    font-size: 11px;
+    text-align: center;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.55);
+}
+footer.credits a {
+    color: #ffd27f;
 }

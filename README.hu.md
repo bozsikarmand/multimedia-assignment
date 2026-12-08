@@ -2,7 +2,7 @@
 
 # Armand's Obstacle Course
 
-Kis böngészős játék HTML5-ben, CSS-ben és JavaScriptben, egy egyetemi Multimédia gyakorlat beadandójaként, 2019-ben. A feladat a Starkid's Obstacle Course újraírása volt: legalább három pálya, bónuszelem, az életek (halálok) kezelése és pontszámítás. A feladatleírás: [doc/mmprogspec2019.pdf](doc/mmprogspec2019.pdf).
+Kis böngészős játék HTML5-ben, CSS-ben és JavaScriptben, egy egyetemi Multimédia gyakorlat beadandójaként, 2019-ben. A feladat a Starkid's Obstacle Course újraírása volt: legalább három pálya, bónuszelem, az életek (halálok) kezelése és pontszámítás.
 
 Élő változat: <https://obstacle.armands.dev>
 
@@ -12,7 +12,7 @@ Egyetemi beadandó, 2019-ben készült el. Nincs továbbfejlesztve.
 
 ## Játékmenet
 
-- A játékos egy Pac-Man-figurát irányít a pálya bal szélétől a jobb széléig.
+- A játékos egy narancssárga golyót irányít a pálya bal szélétől a jobb széléig.
 - A piros dobozok akadályok, némelyikük mozog. Érintéskor hangeffekt szól, egy halál számítódik, és a figura visszakerül a kezdőpontra.
 - A kék dobozok bónuszelemek: begyűjtésükkor csilingelés szól, és nő a dobozszámláló.
 - Három pálya van, mindegyik nehezebb az előzőnél. A halál- és a dobozszámláló, valamint az aktuális pálya a játéktér mellett látszik.
@@ -55,13 +55,15 @@ assets/images/                   grafikák (PNG, GIMP .xcf és SVG forrásokkal)
 assets/sounds/                   zene és hangeffektek
 assets/js/jquery.min.js          jQuery (a feladat megengedte)
 assets/css/style.css             stílus
-doc/mmprogspec2019.pdf           a feladatleírás
 ```
 
 ## Közreműködők
 
-- Zene: Rolemusic („Shipwreck In The Pacific Ocean”, „He Plays Me The Best Rhythms”, „Beach Wedding Dance”, „The Pirate And The Dancer”).
-- Hangeffektek: Freesound (adcbicycle, a fájlnév szerint CC0; justinvoke, „success jingle”).
+- Zene: Rolemusic, „Shipwreck In The Pacific Ocean”, „He Plays Me The Best Rhythms”, „Beach Wedding Dance” és „The Pirate And The Dancer”, a [The Pirate And The Dancer](https://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer) albumról (Free Music Archive). Licenc: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A fájlok változatlanok.
+- Hangeffekt: JustInvoke, [„Success Jingle”](https://freesound.org/s/446111/) (Freesound). Licenc: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Változatlan.
+- Hangeffekt: adcbicycle, „17” (Freesound), CC0.
+- A játék ugyanezt a forrásmegjelölést mutatja a főmenü alján.
+- A játékosfigura és a többi grafika saját munka.
 
 ## Licenc
 

@@ -103,15 +103,28 @@ function Contestant(X, Y, R, V) {
         //context.lineWidth = 2;
         //context.strokeRect(this.X, this.Y, this.R, this.R);
 
+        // Test: narancssarga golyo, ket szemmel (sajat figura)
         context.beginPath();
-        context.arc(this.X, this.Y, this.R, 0.2 * Math.PI, 1.8 * Math.PI, false);
-        context.lineTo(this.X, this.Y);
+        context.arc(this.X, this.Y, this.R, 0, 2 * Math.PI, false);
         context.closePath();
-
+        context.fillStyle = "#FF9F1C";
+        context.fill();
         context.strokeStyle = "#000000";
         context.stroke();
-        context.fillStyle = "#FFFF00";
-        context.fill();
+
+        // Szemek
+        var eyeR = this.R * 0.25, eyeY = this.Y - this.R * 0.3;
+        [-0.15, 0.4].forEach(function (dx) {
+            var ex = contestant.X + contestant.R * dx;
+            context.beginPath();
+            context.arc(ex, eyeY, eyeR, 0, 2 * Math.PI, false);
+            context.fillStyle = "#FFFFFF";
+            context.fill();
+            context.beginPath();
+            context.arc(ex + eyeR * 0.35, eyeY, eyeR * 0.45, 0, 2 * Math.PI, false);
+            context.fillStyle = "#000000";
+            context.fill();
+        });
     }
 }
 

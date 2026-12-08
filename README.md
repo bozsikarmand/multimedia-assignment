@@ -2,7 +2,7 @@
 
 # Armand's Obstacle Course
 
-A small browser game in HTML5, CSS and JavaScript, written as the assignment of a university Multimedia practical course in 2019. The assignment was to remake Starkid's Obstacle Course: at least three levels, a bonus item, handling of lives or deaths, and scoring. The specification is in [doc/mmprogspec2019.pdf](doc/mmprogspec2019.pdf) (Hungarian).
+A small browser game in HTML5, CSS and JavaScript, written as the assignment of a university Multimedia practical course in 2019. The assignment was to remake Starkid's Obstacle Course: at least three levels, a bonus item, handling of lives or deaths, and scoring.
 
 Live: <https://obstacle.armands.dev>
 
@@ -12,7 +12,7 @@ Coursework, completed in 2019. It is not developed further.
 
 ## Gameplay
 
-- You play a Pac-Man figure and move it from the left edge of the field to the right edge.
+- You play an orange ball and move it from the left edge of the field to the right edge.
 - Red boxes are obstacles, some of them moving. Touching one plays a sound, counts a death and puts you back at the start.
 - Blue boxes are bonus items: collecting one plays a jingle and increases the box counter.
 - There are three levels, each harder than the one before. The death and box counters and the current level are shown beside the field.
@@ -55,13 +55,15 @@ assets/images/                   graphics (PNG, with GIMP .xcf and SVG sources)
 assets/sounds/                   music and sound effects
 assets/js/jquery.min.js          jQuery (allowed by the assignment)
 assets/css/style.css             styles
-doc/mmprogspec2019.pdf           assignment specification
 ```
 
 ## Credits
 
-- Music: Rolemusic ("Shipwreck In The Pacific Ocean", "He Plays Me The Best Rhythms", "Beach Wedding Dance", "The Pirate And The Dancer").
-- Sound effects: Freesound (adcbicycle, marked CC0 in the file name; justinvoke, "success jingle").
+- Music: Rolemusic, "Shipwreck In The Pacific Ocean", "He Plays Me The Best Rhythms", "Beach Wedding Dance" and "The Pirate And The Dancer", from the album [The Pirate And The Dancer](https://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer) (Free Music Archive). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The files are unchanged.
+- Sound effect: JustInvoke, ["Success Jingle"](https://freesound.org/s/446111/) (Freesound). Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Unchanged.
+- Sound effect: adcbicycle, "17" (Freesound), CC0.
+- The game shows the same credits at the bottom of the main menu.
+- The player figure and all other graphics are my own work.
 
 ## Licence
 
