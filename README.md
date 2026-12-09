@@ -8,7 +8,9 @@ Live: <https://obstacle.armands.dev>
 
 ## Status
 
-Coursework, completed in 2019. It is not developed further.
+Coursework, completed in 2019. It is not developed further. In 2026 a Hungarian interface was
+added: the switch in the top right corner changes the language (the browser's language is the
+default).
 
 ## Gameplay
 
@@ -54,6 +56,7 @@ game/controller/controller_score.js  score board; data passed between pages in l
 assets/images/                   graphics (PNG, with GIMP .xcf and SVG sources)
 assets/sounds/                   music and sound effects
 assets/js/jquery.min.js          jQuery (allowed by the assignment)
+assets/js/i18n.js                English and Hungarian texts, language switch
 assets/css/style.css             styles
 ```
 

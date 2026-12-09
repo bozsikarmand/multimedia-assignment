@@ -1,29 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title="briefTitle">
 <head>
     <meta charset="UTF-8">
     <title>Armand's Obstacle Course (Briefing)</title>
     <link rel="stylesheet" href="../../../assets/css/style.css" />
     <script src="../../../assets/js/jquery.min.js"></script>
+    <script src="../../../assets/js/i18n.js"></script>
     <meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
 </head>
 <body style="background-image: url(../../../assets/images/MainMenuBackground.png)">
     <div class="center-start">
-        <div class="brief-title">
-            Armand's Obstacle Course
-        </div>
-        <div class="brief-info">
-            Your main goal is to not to die ;] and to accomplish that, you only need to do some really simple things:
-        </div>
+        <div class="brief-title" data-i18n="title">Armand's Obstacle Course</div>
+        <div class="brief-info" data-i18n="briefInfo">Your main goal is to not to die ;] and to accomplish that, you only need to do some really simple things:</div>
         <div class="brief-objects">
-            Collect the <span id="star">blue</span> boxes. <img src="../../../assets/images/CollectBox.png"> <br />
-            Avoid <span id="obstacle">red boxes.</span> <img src="../../../assets/images/ObstacleBox.png"> <br />
+            <span data-i18n="collectPre">Collect the</span> <span id="star" data-i18n="blue">blue</span> <span data-i18n="collectPost">boxes.</span> <img src="../../../assets/images/CollectBox.png"> <br />
+            <span data-i18n="avoidPre">Avoid</span> <span id="obstacle" data-i18n="red">red boxes.</span> <img src="../../../assets/images/ObstacleBox.png"> <br />
             <br/>
-            You are the <span id="player">orange ball.</span> <img src="../../../assets/images/Player.png">
+            <span data-i18n="youArePre">You are the</span> <span id="player" data-i18n="orange">orange ball.</span> <img src="../../../assets/images/Player.png">
         </div>
         <div class="brief-controls">
-            <span id="controls-title">Controls:</span>
-            <span id="controls-info">
+            <span id="controls-title" data-i18n="controls">Controls:</span>
+            <span id="controls-info" data-i18n-html="controlsInfo">
                 <br />
                 W/↑: UP <br />
                 S/↓: DOWN <br />
@@ -32,7 +29,7 @@
             </span>
         </div>
         <div class="level-start">
-            <button onclick="window.location.href='../action/action_game.html'" id="button-Start">START</button>
+            <button onclick="window.location.href='../action/action_game.html'" id="button-Start" data-i18n="start">START</button>
         </div>
     </div>
 </body>

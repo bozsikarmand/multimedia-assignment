@@ -8,7 +8,9 @@ Kis böngészős játék HTML5-ben, CSS-ben és JavaScriptben, egy egyetemi Mult
 
 ## Állapot
 
-Egyetemi beadandó, 2019-ben készült el. Nincs továbbfejlesztve.
+Egyetemi beadandó, 2019-ben készült el. Nincs továbbfejlesztve. 2026-ban magyar felületet kapott:
+a jobb felső sarokban lévő kapcsolóval lehet nyelvet váltani (alapból a böngésző nyelvét
+követi).
 
 ## Játékmenet
 
@@ -54,6 +56,7 @@ game/controller/controller_score.js  toplista; az oldalak közötti adatátadás
 assets/images/                   grafikák (PNG, GIMP .xcf és SVG forrásokkal)
 assets/sounds/                   zene és hangeffektek
 assets/js/jquery.min.js          jQuery (a feladat megengedte)
+assets/js/i18n.js                angol és magyar szövegek, nyelvváltó
 assets/css/style.css             stílus
 ```
 

@@ -28,15 +28,15 @@ function init(e) {
     // Beallitom a szovegtulajdonsagokat
     context.font = "32px Times New Roman";
     context.fillStyle = 'white';
-    context.fillText("Armand's Obstacle Course", 360, 50);
+    context.fillText(t("title"), 360, 50);
     // Udvozlo szoveg
     context.font = "24px Consolas";
     context.fillStyle = 'red';
-    context.fillText("Remember: Try not to die!", 360, 100);
+    context.fillText(t("remember"), 360, 100);
     // Itt jelzem, hogy mivel kattintson a kezdeshez
     context.font = "24px Consolas";
     context.fillStyle = 'yellow';
-    context.fillText("Click LMB to start", 360, 150);
+    context.fillText(t("clickToStart"), 360, 150);
 }
 
 // Kezelem az egerkattintast
@@ -263,8 +263,8 @@ function gameScore() {
 function showActualLevelText() {
     context.font = "20px Times New Roman";
     context.fillStyle = 'black';
-    context.fillText("Level", canvas.width - 64, canvas.height - 32);
-    context.fillText(actualLevel + " of 3", canvas.width - 64, canvas.height - 8);
+    context.fillText(t("level"), canvas.width - 64, canvas.height - 32);
+    context.fillText(actualLevel + t("of3"), canvas.width - 64, canvas.height - 8);
 }
 
 // aktualis szint
@@ -403,11 +403,11 @@ function nextLevel() {
     // Beallitom a szovegtulajdonsagokat
     context.font = "32px Times New Roman";
     context.fillStyle = 'white';
-    context.fillText("Oh, hello there!", 360, 50);
+    context.fillText(t("hello"), 360, 50);
     // Itt jelzem, hogy mivel kattintson a kezdeshez
     context.font = "24px Consolas";
     context.fillStyle = 'yellow';
-    context.fillText("Believe me, the next level will be harder!", 360, 100);
+    context.fillText(t("harder"), 360, 100);
 
     // Kesleltetve indul (4s)
     setTimeout(level2, 4000);
@@ -521,7 +521,7 @@ function nextLevel2() {
     // Itt jelzem, hogy mivel kattintson a kezdeshez
     context.font = "24px Consolas";
     context.fillStyle = 'red';
-    context.fillText("The end is near!", 360, 100);
+    context.fillText(t("endNear"), 360, 100);
 
     setTimeout(level3, 4000);
 
@@ -647,16 +647,16 @@ function gameFinish() {
 
     context.font = "40px Arial";
     context.fillStyle = 'red';
-    context.fillText("Successfully survived the game!", 310, 50);
+    context.fillText(t("survived"), 310, 50);
 
     context.fillStyle = 'black';
-    context.fillText("Final score:", 355, 200);
+    context.fillText(t("finalScore"), 355, 200);
 
     context.fillText(finalScore.toString(), 440, 250);
 
     context.font = "40px Arial";
     context.fillStyle = 'black';
-    context.fillText("Redirecting to high scores!", 200, 100);
+    context.fillText(t("redirecting"), 200, 100);
 
     // Itt lerakom localStorage-be a pontot
     localStorage.setItem('gameFinishScore', finalScore.toString());

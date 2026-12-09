@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title="inputTitle">
 <head>
     <meta charset="UTF-8">
     <title>Armand's Obstacle Course (Providing data)</title>
     <link rel="stylesheet" href="../../../assets/css/style.css" />
+    <script src="../../../assets/js/i18n.js"></script>
     <style>
         #player-textbox input {
             outline: 0;
@@ -22,8 +23,8 @@
 <body style="background-image: url(../../../assets/images/MainMenuBackground.png)">
 <div class="center-game">
     <form id="player-textbox">
-        <input type="text" id="textbox-playerName" placeholder="Your name:" required="required">
-        <button type="button" id="button-playerName" onclick="redirect()">Submit my score!</button>
+        <input type="text" id="textbox-playerName" placeholder="Your name:" data-i18n-placeholder="yourName" required="required">
+        <button type="button" id="button-playerName" onclick="redirect()" data-i18n="submit">Submit my score!</button>
     </form>
 </div>
 <script src="../../controller/controller_score.js"></script>

@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title="title">
 <head>
     <meta charset="UTF-8">
     <title>Armand's Obstacle Course</title>
     <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/i18n.js"></script>
     <meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
 </head>
 <body style="background-image: url(assets/images/MainMenuBackground.png)">
@@ -11,18 +12,16 @@
         <audio autoplay id="mainMenuBackgroundMusic">
             <source src="assets/sounds/Rolemusic_-_Shipwreck_In_The_Pacific_Ocean.mp3">
         </audio>
-        <div class="title">
-            Armand's Obstacle Course
-        </div>
-        <button onclick="window.location.href='game/view/brief/brief_game.html'" id="button-Play">PLAY</button>
+        <div class="title" data-i18n="title">Armand's Obstacle Course</div>
+        <button onclick="window.location.href='game/view/brief/brief_game.html'" id="button-Play" data-i18n="play">PLAY</button>
         <script type="text/javascript">
             var mainMenuBackground = document.getElementById("mainMenuBackgroundMusic");
             mainMenuBackground.volume = 0.3;
         </script>
     </div>
     <footer class="credits">
-        Music: Rolemusic, <a href="https://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer">The Pirate And The Dancer</a> (Free Music Archive), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
-        Sounds: JustInvoke, <a href="https://freesound.org/s/446111/">Success Jingle</a> (Freesound), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; adcbicycle (Freesound), CC0.
+        <span data-i18n="music">Music:</span> Rolemusic, <a href="https://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer">The Pirate And The Dancer</a> (Free Music Archive), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+        <span data-i18n="sounds">Sounds:</span> JustInvoke, <a href="https://freesound.org/s/446111/">Success Jingle</a> (Freesound), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; adcbicycle (Freesound), CC0.
     </footer>
 </body>
 </html>
