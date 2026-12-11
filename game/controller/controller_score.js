@@ -25,5 +25,5 @@ function kvUserScoreToTable() {
 }
 
 function newGame() {
-    window.location.href='../../index.html';
+    window.location.href='../../../index.html';
 }
